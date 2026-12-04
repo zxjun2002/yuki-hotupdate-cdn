@@ -1,0 +1,10 @@
+{
+    "environmentName": "Dev",
+    "buildTarget": "StandaloneWindows64",
+    "version": "0.3.0",
+    "createdAt": "2026-12-04 04:00",
+    "stateFilePath": "D:\\a\\YukiFrameWork\\YukiFrameWork\\HybridCLRData\\HotUpdateBaselines\\Releases\\Dev\\StandaloneWindows64\\0.3.0\\addressables_content_state.bin",
+    "archiveDirectory": "D:\\a\\YukiFrameWork\\YukiFrameWork\\HybridCLRData\\HotUpdateBaselines\\Releases\\Dev\\StandaloneWindows64\\0.3.0",
+    "isCurrentWorkspaceFallback": false,
+    "hasAotSnapshot": true
+}

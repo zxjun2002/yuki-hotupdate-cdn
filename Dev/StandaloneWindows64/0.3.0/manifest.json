@@ -1,0 +1,27 @@
+{
+    "buildTarget": "StandaloneWindows64",
+    "hotUpdateAssemblies": [
+        "Config.dll",
+        "Runtime.dll"
+    ],
+    "aotAssemblies": [
+        "BehaviorDesigner.Runtime.dll",
+        "Gilzoide.SqliteNet.dll",
+        "Google.Protobuf.dll",
+        "Main.dll",
+        "MemoryPack.Core.dll",
+        "Newtonsoft.Json.dll",
+        "System.Core.dll",
+        "System.Runtime.CompilerServices.Unsafe.dll",
+        "System.dll",
+        "UniTask.Addressables.dll",
+        "UniTask.Linq.dll",
+        "UniTask.dll",
+        "Unity.Addressables.dll",
+        "Unity.InputSystem.dll",
+        "Unity.ResourceManager.dll",
+        "UnityEngine.CoreModule.dll",
+        "UnityEngine.UI.dll",
+        "mscorlib.dll"
+    ]
+}
